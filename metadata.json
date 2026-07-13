@@ -1,0 +1,6 @@
+{
+  "name": "Modern Portfolio",
+  "description": "A modern, frontend-only developer portfolio built with React and Tailwind CSS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
